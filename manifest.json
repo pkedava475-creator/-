@@ -1,0 +1,16 @@
+{
+  "short_name": "Дія",
+  "name": "Дія — Державні послуги",
+  "icons": [
+    {
+      "src": "IMG_20260615_191713_014.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "display": "standalone",
+  "orientation": "portrait"
+}
